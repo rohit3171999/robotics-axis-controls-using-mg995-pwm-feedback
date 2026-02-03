@@ -10,5 +10,19 @@ void setup() {
 }
 
 void loop() {
-// write your code here
+    // Rotate from 0 to 180
+    for (int angle = 0; angle <= 180; angle += 10) {
+        mg995.write(angle);
+        Serial.print("Angle: ");
+        Serial.println(angle);
+        delay(500);
+    }
+
+    // Rotate back from 180 to 0
+    for (int angle = 180; angle >= 0; angle -= 10) {
+        mg995.write(angle);
+        Serial.print("Angle: ");
+        Serial.println(angle);
+        delay(500);
+    }
 }
